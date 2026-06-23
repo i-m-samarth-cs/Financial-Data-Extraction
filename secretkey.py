@@ -1,0 +1,1 @@
+openapi_key = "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"
