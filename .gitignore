@@ -1,1 +1,3 @@
+__pycache__/
 secretkey.py
+.env
